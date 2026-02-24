@@ -16,10 +16,10 @@ function bar(data){
 </script>
 
 <template>
-    <div class="container-fluid bg-primary bg-primary">
+    <div class="container-fluid bg-pip">
         <div class="row vh-100 align-items-center justify-content-center ">
-            <div class="col-12 col-md-8 col-lg-6">
-                <div class="card" >
+            <div class="col-12 col-md-9 col-lg-7 col-lx-6">
+                <div class="card pt-4 pb-4" >
                     <InputRow @update:to-do-list="foo"/>
                     <ListRow 
                         v-for="(value, index) in bars" 
@@ -33,5 +33,7 @@ function bar(data){
 </template>
 
 <style scoped>
-
+.bg-pip {
+    background-color: rgb(62, 99, 203);
+}
 </style>
